@@ -1,0 +1,1 @@
+import ServicePage from "@/components/ServicePage";import {heating} from "@/data/services";export default function Page(){return <ServicePage name="Heating" title="Reliable Residential Heating Solutions" description="Professional furnace, heat pump, boiler and thermostat services for dependable Illinois winter comfort." items={heating}/>;}

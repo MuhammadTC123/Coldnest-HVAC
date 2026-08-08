@@ -1,0 +1,784 @@
+[
+  {
+    "category": "heating",
+    "slug": "furnace-repair",
+    "title": "Furnace Repair",
+    "description": "Restore reliable heat with professional residential furnace troubleshooting and repair.",
+    "intro": "Common furnace problems can include weak airflow, ignition issues, unusual cycling, cold air from vents, or a system that will not start.",
+    "bullets": [
+      "Furnace not heating",
+      "Short cycling",
+      "Ignition or pilot problems",
+      "Unusual noises",
+      "Weak airflow",
+      "Thermostat-related issues"
+    ],
+    "faqs": [
+      {
+        "q": "When should I call for furnace repair?",
+        "a": "If your furnace is not heating normally, cycles frequently, makes new noises, or produces weak airflow, a professional inspection is appropriate."
+      },
+      {
+        "q": "Can every furnace be repaired?",
+        "a": "Not always. Age, condition, parts availability and repair cost can make replacement more practical in some cases."
+      },
+      {
+        "q": "Do you service residential furnaces only?",
+        "a": "Yes. ColdNest focuses on residential heating and cooling."
+      }
+    ],
+    "related": [
+      "Furnace Maintenance",
+      "Furnace Replacement",
+      "Thermostat Installation"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "furnace-installation",
+    "title": "Furnace Installation",
+    "description": "Professional residential furnace installation designed around your home's heating needs.",
+    "intro": "A properly selected and installed furnace supports comfort, efficiency and dependable operation. ColdNest focuses on sizing, airflow and clean workmanship.",
+    "bullets": [
+      "New system planning",
+      "Equipment selection",
+      "Residential installation",
+      "Airflow considerations",
+      "Thermostat integration",
+      "Startup and testing"
+    ],
+    "faqs": [
+      {
+        "q": "How do I choose the right furnace?",
+        "a": "Home size, insulation, ductwork, climate and efficiency goals all influence system selection."
+      },
+      {
+        "q": "How long does furnace installation take?",
+        "a": "Timing varies by home and installation complexity. Final scheduling is confirmed after evaluating the project."
+      },
+      {
+        "q": "Do you offer financing?",
+        "a": "No. ColdNest does not advertise financing or monthly payment plans."
+      }
+    ],
+    "related": [
+      "Furnace Replacement",
+      "Smart Thermostats",
+      "Heat Pump Installation"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "furnace-replacement",
+    "title": "Furnace Replacement",
+    "description": "Replace an aging or unreliable furnace with a modern residential heating system.",
+    "intro": "Replacement may make sense when repairs become frequent, comfort is uneven, efficiency is poor or the existing furnace is near the end of its useful life.",
+    "bullets": [
+      "Replacement assessment",
+      "System sizing",
+      "Efficiency options",
+      "Old equipment removal",
+      "New installation",
+      "System startup"
+    ],
+    "faqs": [
+      {
+        "q": "When should a furnace be replaced?",
+        "a": "Frequent repairs, increasing energy use, uneven comfort and advanced age are common reasons to consider replacement."
+      },
+      {
+        "q": "Will a higher-efficiency furnace always save more money?",
+        "a": "Not necessarily. The best choice depends on your home, usage, ductwork and overall project cost."
+      },
+      {
+        "q": "Is an in-home evaluation required?",
+        "a": "Yes, final equipment selection and pricing should be based on the actual home and installation conditions."
+      }
+    ],
+    "related": [
+      "Furnace Repair",
+      "Furnace Installation",
+      "Thermostat Installation"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "furnace-maintenance",
+    "title": "Furnace Maintenance",
+    "description": "Seasonal residential furnace maintenance to support dependable operation.",
+    "intro": "Routine maintenance helps identify wear, airflow issues and operating concerns before they become larger problems.",
+    "bullets": [
+      "Visual inspection",
+      "Filter check",
+      "Burner inspection",
+      "Blower check",
+      "Thermostat check",
+      "Operational testing"
+    ],
+    "faqs": [
+      {
+        "q": "How often should a furnace be maintained?",
+        "a": "Many homeowners schedule professional furnace maintenance annually, typically before the heating season."
+      },
+      {
+        "q": "Does maintenance guarantee there will be no breakdowns?",
+        "a": "No. Maintenance reduces risk and can identify developing issues, but no service can guarantee a system will never fail."
+      },
+      {
+        "q": "Do you sell maintenance memberships?",
+        "a": "No. ColdNest does not offer maintenance memberships or monthly plans."
+      }
+    ],
+    "related": [
+      "Furnace Repair",
+      "Filter Replacement",
+      "Smart Thermostats"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "heat-pump-repair",
+    "title": "Heat Pump Repair",
+    "description": "Residential heat pump troubleshooting and repair for heating performance issues.",
+    "intro": "Heat pumps can develop refrigerant, airflow, controls, defrost or electrical problems that affect heating and cooling performance.",
+    "bullets": [
+      "Heating performance issues",
+      "Defrost concerns",
+      "Airflow problems",
+      "Controls diagnosis",
+      "Electrical checks",
+      "System testing"
+    ],
+    "faqs": [
+      {
+        "q": "Why is my heat pump blowing cool air in winter?",
+        "a": "Heat pumps often supply air that feels cooler than furnace air, but unusually cold output or poor room comfort may indicate a problem."
+      },
+      {
+        "q": "Can heat pumps work in Illinois winters?",
+        "a": "Modern systems can perform well in cold climates when properly selected and installed, though application details matter."
+      },
+      {
+        "q": "Do you repair commercial heat pumps?",
+        "a": "No. ColdNest focuses on residential systems."
+      }
+    ],
+    "related": [
+      "Heat Pump Installation",
+      "Heat Pump Maintenance",
+      "Thermostat Installation"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "heat-pump-installation",
+    "title": "Heat Pump Installation",
+    "description": "Efficient residential heat pump installation for year-round comfort.",
+    "intro": "A heat pump can provide both heating and cooling. Proper system selection depends on home size, insulation, electrical capacity and comfort goals.",
+    "bullets": [
+      "System evaluation",
+      "Heat pump selection",
+      "Indoor/outdoor equipment",
+      "Controls integration",
+      "Installation",
+      "Performance testing"
+    ],
+    "faqs": [
+      {
+        "q": "Are heat pumps good for both heating and cooling?",
+        "a": "Yes. Heat pumps move heat in either direction and can provide both heating and cooling."
+      },
+      {
+        "q": "Can a heat pump replace a furnace?",
+        "a": "In some homes, yes. In others, dual-fuel or supplemental heat may be appropriate depending on design and climate."
+      },
+      {
+        "q": "Will you quote the project without seeing the home?",
+        "a": "Only a budgeting estimate should be given remotely. Final pricing requires an in-home evaluation."
+      }
+    ],
+    "related": [
+      "Heat Pump Repair",
+      "Heat Pump Cooling",
+      "Smart Thermostats"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "heat-pump-maintenance",
+    "title": "Heat Pump Maintenance",
+    "description": "Routine heat pump maintenance for reliable heating and cooling performance.",
+    "intro": "Because a heat pump may operate much of the year, regular inspection can help maintain airflow, controls and system performance.",
+    "bullets": [
+      "Coil inspection",
+      "Filter check",
+      "Electrical checks",
+      "Drain inspection",
+      "Thermostat check",
+      "Heating/cooling testing"
+    ],
+    "faqs": [
+      {
+        "q": "How often should a heat pump be maintained?",
+        "a": "Because heat pumps operate in both seasons, many homeowners schedule inspection at least annually and sometimes twice per year."
+      },
+      {
+        "q": "Does heat pump maintenance include refrigerant charging?",
+        "a": "Refrigerant should not be added automatically. Pressures and system operation should be evaluated first."
+      },
+      {
+        "q": "Do you offer maintenance plans?",
+        "a": "No monthly memberships or maintenance plans are offered."
+      }
+    ],
+    "related": [
+      "Heat Pump Repair",
+      "Heat Pump Installation",
+      "Filter Replacement"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "boiler-repair",
+    "title": "Boiler Repair",
+    "description": "Residential boiler troubleshooting and repair for dependable hydronic heat.",
+    "intro": "Boilers may experience circulation, controls, ignition, pressure or zone problems that reduce comfort or stop heating.",
+    "bullets": [
+      "No-heat diagnosis",
+      "Circulation issues",
+      "Controls checks",
+      "Zone problems",
+      "Pressure concerns",
+      "Operational testing"
+    ],
+    "faqs": [
+      {
+        "q": "What are signs a boiler needs service?",
+        "a": "No heat, uneven zones, unusual noises, pressure problems or recurring shutdowns are common reasons to schedule service."
+      },
+      {
+        "q": "Do you work on residential boilers?",
+        "a": "Yes. Boiler services listed on this site are for residential heating systems."
+      },
+      {
+        "q": "Is every boiler worth repairing?",
+        "a": "No. Condition, age, safety, parts availability and repair cost should all be considered."
+      }
+    ],
+    "related": [
+      "Boiler Installation",
+      "Thermostat Installation",
+      "Heating"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "boiler-installation",
+    "title": "Boiler Installation",
+    "description": "Professional residential boiler installation and replacement.",
+    "intro": "A well-designed boiler system depends on proper equipment selection, distribution, controls and installation practices.",
+    "bullets": [
+      "Project evaluation",
+      "Boiler selection",
+      "Hydronic considerations",
+      "Controls setup",
+      "Installation",
+      "Startup testing"
+    ],
+    "faqs": [
+      {
+        "q": "What affects boiler replacement cost?",
+        "a": "Equipment type, venting, piping, zones, controls and installation conditions all affect final cost."
+      },
+      {
+        "q": "Can a new boiler improve comfort?",
+        "a": "It can, especially when the old system is unreliable or poorly controlled, but the overall system design matters."
+      },
+      {
+        "q": "Do you install commercial boilers?",
+        "a": "No. ColdNest focuses on residential heating."
+      }
+    ],
+    "related": [
+      "Boiler Repair",
+      "Thermostat Installation",
+      "Heating"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "thermostat-installation",
+    "title": "Thermostat Installation",
+    "description": "Professional thermostat installation for easier residential comfort control.",
+    "intro": "A properly installed thermostat can improve control and convenience when matched correctly with your HVAC equipment.",
+    "bullets": [
+      "Compatibility check",
+      "Thermostat installation",
+      "Wiring review",
+      "Basic setup",
+      "Heating/cooling test",
+      "Homeowner orientation"
+    ],
+    "faqs": [
+      {
+        "q": "Will any thermostat work with my HVAC system?",
+        "a": "No. Compatibility depends on equipment type, staging, wiring and controls."
+      },
+      {
+        "q": "Can you install a thermostat I already purchased?",
+        "a": "Potentially, if it is compatible with your system and installation requirements."
+      },
+      {
+        "q": "Do smart thermostats save energy?",
+        "a": "They can support more efficient scheduling, but actual savings depend on equipment, settings and household use."
+      }
+    ],
+    "related": [
+      "Smart Thermostats",
+      "Furnace Repair",
+      "AC Repair"
+    ]
+  },
+  {
+    "category": "heating",
+    "slug": "smart-thermostats",
+    "title": "Smart Thermostats",
+    "description": "Upgrade residential HVAC controls with a compatible smart thermostat.",
+    "intro": "Smart thermostats can provide scheduling, remote access and improved visibility into home comfort when correctly matched to the HVAC system.",
+    "bullets": [
+      "Compatibility review",
+      "Smart thermostat setup",
+      "App connection guidance",
+      "Scheduling setup",
+      "System testing",
+      "User orientation"
+    ],
+    "faqs": [
+      {
+        "q": "What features do smart thermostats offer?",
+        "a": "Common features include scheduling, mobile control, learning functions, alerts and energy reports."
+      },
+      {
+        "q": "Do I need a C-wire?",
+        "a": "Some models require one while others use adapters or alternative wiring. Compatibility should be checked first."
+      },
+      {
+        "q": "Can a smart thermostat control multiple zones?",
+        "a": "That depends on the zoning system and thermostat platform."
+      }
+    ],
+    "related": [
+      "Thermostat Installation",
+      "Heating",
+      "Cooling"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "ac-repair",
+    "title": "AC Repair",
+    "description": "Professional residential air conditioning troubleshooting and repair.",
+    "intro": "Cooling issues can come from airflow, refrigerant circuit, electrical, condensate or control problems. Proper diagnosis comes before repair.",
+    "bullets": [
+      "No-cooling diagnosis",
+      "Weak airflow",
+      "Electrical checks",
+      "Condensate issues",
+      "Controls diagnosis",
+      "Performance testing"
+    ],
+    "faqs": [
+      {
+        "q": "Why is my AC running but not cooling?",
+        "a": "Possible causes include airflow restrictions, refrigerant problems, dirty coils, electrical faults or controls issues."
+      },
+      {
+        "q": "Should refrigerant be added every year?",
+        "a": "No. A properly sealed system should not need routine refrigerant top-offs. A leak should be investigated."
+      },
+      {
+        "q": "Do you provide same-day guarantees?",
+        "a": "No. ColdNest does not advertise same-day or arrival-time guarantees."
+      }
+    ],
+    "related": [
+      "AC Maintenance",
+      "AC Replacement",
+      "Thermostat Installation"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "ac-installation",
+    "title": "AC Installation",
+    "description": "Professional residential air conditioning installation for dependable summer comfort.",
+    "intro": "Correct sizing, airflow and installation quality are critical to comfort, humidity control and equipment life.",
+    "bullets": [
+      "Load and system considerations",
+      "Equipment selection",
+      "Indoor/outdoor installation",
+      "Drainage review",
+      "Controls integration",
+      "Startup testing"
+    ],
+    "faqs": [
+      {
+        "q": "How is AC size selected?",
+        "a": "Home size alone is not enough. Insulation, windows, orientation, ductwork and other factors matter."
+      },
+      {
+        "q": "Can an oversized AC cool better?",
+        "a": "Not necessarily. Oversizing can lead to short cycling and poor humidity control."
+      },
+      {
+        "q": "Is final pricing available online?",
+        "a": "Final installation pricing requires an in-home evaluation."
+      }
+    ],
+    "related": [
+      "AC Replacement",
+      "AC Maintenance",
+      "Smart Thermostats"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "ac-replacement",
+    "title": "AC Replacement",
+    "description": "Replace an aging residential AC system with a properly selected cooling solution.",
+    "intro": "Replacement can improve reliability and comfort when existing equipment is old, inefficient or expensive to keep repairing.",
+    "bullets": [
+      "Existing system review",
+      "Replacement options",
+      "Efficiency choices",
+      "Equipment removal",
+      "Installation",
+      "Commissioning"
+    ],
+    "faqs": [
+      {
+        "q": "When should I consider AC replacement?",
+        "a": "Frequent breakdowns, high repair cost, poor comfort and advanced equipment age are common reasons."
+      },
+      {
+        "q": "Should I replace the furnace and AC together?",
+        "a": "Sometimes it makes sense, especially when components are matched or both are aging, but it is not always required."
+      },
+      {
+        "q": "Do you offer financing?",
+        "a": "No financing or monthly payment programs are advertised."
+      }
+    ],
+    "related": [
+      "AC Repair",
+      "AC Installation",
+      "Thermostat Installation"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "ac-maintenance",
+    "title": "AC Maintenance",
+    "description": "Seasonal residential AC maintenance for reliable cooling performance.",
+    "intro": "Routine inspection can help identify airflow, electrical, drainage and operating issues before peak summer demand.",
+    "bullets": [
+      "Filter check",
+      "Outdoor coil inspection",
+      "Electrical inspection",
+      "Drain check",
+      "Thermostat test",
+      "Cooling performance check"
+    ],
+    "faqs": [
+      {
+        "q": "How often should AC maintenance be performed?",
+        "a": "Many homeowners schedule AC maintenance annually before cooling season."
+      },
+      {
+        "q": "Does maintenance include duct cleaning?",
+        "a": "Not automatically. Duct services are separate from standard HVAC equipment maintenance."
+      },
+      {
+        "q": "Do you offer monthly maintenance plans?",
+        "a": "No. ColdNest does not offer monthly plans or maintenance memberships."
+      }
+    ],
+    "related": [
+      "AC Repair",
+      "Filter Replacement",
+      "Smart Thermostats"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "heat-pump-cooling",
+    "title": "Heat Pump Cooling",
+    "description": "Residential heat pump cooling service and performance support.",
+    "intro": "In cooling mode, a heat pump operates similarly to central AC and depends on proper refrigerant, airflow, controls and drainage.",
+    "bullets": [
+      "Cooling diagnosis",
+      "Airflow checks",
+      "Controls checks",
+      "Drainage review",
+      "Electrical inspection",
+      "Performance testing"
+    ],
+    "faqs": [
+      {
+        "q": "Is heat pump cooling different from central AC?",
+        "a": "The cooling cycle is very similar. A heat pump adds the ability to reverse operation for heating."
+      },
+      {
+        "q": "Why is my heat pump not cooling well?",
+        "a": "Airflow restrictions, dirty coils, refrigerant issues, controls or equipment faults are possible causes."
+      },
+      {
+        "q": "Can you service residential heat pumps?",
+        "a": "Yes, for residential applications."
+      }
+    ],
+    "related": [
+      "Heat Pump Repair",
+      "Heat Pump Installation",
+      "AC Maintenance"
+    ]
+  },
+  {
+    "category": "cooling",
+    "slug": "mini-split-installation",
+    "title": "Mini Split Installation",
+    "description": "Flexible ductless mini split installation for residential zoned comfort.",
+    "intro": "Mini splits can be useful for additions, finished spaces, rooms without ductwork or homes needing independent temperature zones.",
+    "bullets": [
+      "Application review",
+      "Indoor unit placement",
+      "Outdoor unit planning",
+      "Line-set routing",
+      "Electrical coordination",
+      "Startup testing"
+    ],
+    "faqs": [
+      {
+        "q": "Where are mini splits useful?",
+        "a": "They are commonly used in additions, garages converted to living space, older homes and areas without practical ductwork."
+      },
+      {
+        "q": "Can one outdoor unit serve multiple rooms?",
+        "a": "Multi-zone systems can serve several indoor units, depending on design and equipment."
+      },
+      {
+        "q": "Are mini splits only for cooling?",
+        "a": "Many ductless mini splits are heat pumps and can provide both heating and cooling."
+      }
+    ],
+    "related": [
+      "Heat Pump Installation",
+      "AC Installation",
+      "Smart Thermostats"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "air-purifiers",
+    "title": "Air Purifiers",
+    "description": "Residential whole-home air purification options integrated with HVAC systems.",
+    "intro": "Air purification products can complement filtration by helping address certain airborne particles or contaminants, depending on technology.",
+    "bullets": [
+      "Product evaluation",
+      "HVAC compatibility",
+      "Whole-home options",
+      "Installation",
+      "Controls setup",
+      "System review"
+    ],
+    "faqs": [
+      {
+        "q": "Do air purifiers replace HVAC filters?",
+        "a": "Usually no. Most whole-home air purification products work alongside proper filtration."
+      },
+      {
+        "q": "Can an air purifier remove every contaminant?",
+        "a": "No. Performance depends on technology and contaminant type; no device removes everything."
+      },
+      {
+        "q": "Where are whole-home purifiers installed?",
+        "a": "Many are integrated into the HVAC duct system near the air handler or furnace."
+      }
+    ],
+    "related": [
+      "Filter Replacement",
+      "UV Air Cleaners",
+      "Humidifiers"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "humidifiers",
+    "title": "Humidifiers",
+    "description": "Whole-home humidifier solutions for dry indoor air during Illinois winters.",
+    "intro": "Proper humidity can improve comfort when winter heating leaves indoor air excessively dry.",
+    "bullets": [
+      "Humidity evaluation",
+      "Equipment selection",
+      "HVAC integration",
+      "Water connection considerations",
+      "Controls setup",
+      "Operation review"
+    ],
+    "faqs": [
+      {
+        "q": "What indoor humidity level is best?",
+        "a": "A comfortable target varies with outdoor temperature, home construction and condensation risk."
+      },
+      {
+        "q": "Can too much humidity cause problems?",
+        "a": "Yes. Excess humidity can contribute to window condensation and moisture concerns."
+      },
+      {
+        "q": "Are whole-home humidifiers automatic?",
+        "a": "Many systems can regulate humidity automatically when paired with appropriate controls."
+      }
+    ],
+    "related": [
+      "Dehumidifiers",
+      "Thermostat Upgrades",
+      "Filter Replacement"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "dehumidifiers",
+    "title": "Dehumidifiers",
+    "description": "Whole-home dehumidification options for improved residential comfort.",
+    "intro": "Excess indoor humidity can make a home feel warmer and may contribute to moisture-related discomfort.",
+    "bullets": [
+      "Humidity assessment",
+      "Equipment selection",
+      "HVAC integration",
+      "Drainage planning",
+      "Controls setup",
+      "Performance review"
+    ],
+    "faqs": [
+      {
+        "q": "When is a whole-home dehumidifier useful?",
+        "a": "It may help when indoor humidity remains high despite normal AC operation or in moisture-prone homes."
+      },
+      {
+        "q": "Does an AC already dehumidify?",
+        "a": "Yes, during normal cooling operation, but some homes need additional moisture removal."
+      },
+      {
+        "q": "Can dehumidification improve comfort?",
+        "a": "Yes. Lower humidity can make indoor conditions feel more comfortable at the same temperature."
+      }
+    ],
+    "related": [
+      "Humidifiers",
+      "Air Purifiers",
+      "AC Maintenance"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "uv-air-cleaners",
+    "title": "UV Air Cleaners",
+    "description": "HVAC-integrated UV air treatment options for residential systems.",
+    "intro": "UV-C products are commonly installed near coils or within duct systems and may help control certain biological growth on illuminated surfaces.",
+    "bullets": [
+      "Application review",
+      "Equipment selection",
+      "Placement planning",
+      "Installation",
+      "Electrical setup",
+      "Safety review"
+    ],
+    "faqs": [
+      {
+        "q": "What do UV air cleaners do?",
+        "a": "Depending on design, UV-C systems can help address certain microorganisms on illuminated HVAC surfaces or in moving air."
+      },
+      {
+        "q": "Do UV lights replace filters?",
+        "a": "No. UV treatment and particle filtration serve different purposes."
+      },
+      {
+        "q": "Are UV systems safe?",
+        "a": "They should be installed so occupants are not directly exposed to UV-C light and according to manufacturer requirements."
+      }
+    ],
+    "related": [
+      "Air Purifiers",
+      "Filter Replacement",
+      "Indoor Air Quality"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "filter-replacement",
+    "title": "Filter Replacement",
+    "description": "Residential HVAC filter selection and replacement guidance.",
+    "intro": "The right filter supports airflow and particle capture without creating excessive resistance for the system.",
+    "bullets": [
+      "Filter inspection",
+      "Size verification",
+      "MERV considerations",
+      "Replacement",
+      "Airflow awareness",
+      "Maintenance guidance"
+    ],
+    "faqs": [
+      {
+        "q": "How often should HVAC filters be replaced?",
+        "a": "It varies by filter type, household conditions, pets, construction dust and system use."
+      },
+      {
+        "q": "Is a higher MERV filter always better?",
+        "a": "No. Higher resistance may be inappropriate for some systems. Filter selection should consider airflow capability."
+      },
+      {
+        "q": "Can a dirty filter cause HVAC problems?",
+        "a": "Yes. Restricted airflow can reduce comfort and contribute to equipment performance issues."
+      }
+    ],
+    "related": [
+      "Air Purifiers",
+      "AC Maintenance",
+      "Furnace Maintenance"
+    ]
+  },
+  {
+    "category": "indoor-air-quality",
+    "slug": "thermostat-upgrades",
+    "title": "Thermostat Upgrades",
+    "description": "Modern thermostat upgrades for more convenient residential HVAC control.",
+    "intro": "Upgrading controls can provide easier scheduling, remote access and better visibility when the thermostat is compatible with the equipment.",
+    "bullets": [
+      "Compatibility review",
+      "Control selection",
+      "Installation",
+      "App setup guidance",
+      "Scheduling",
+      "System testing"
+    ],
+    "faqs": [
+      {
+        "q": "What should I consider before upgrading a thermostat?",
+        "a": "Equipment compatibility, wiring, HVAC staging, accessories and desired smart-home features."
+      },
+      {
+        "q": "Can a thermostat control humidity equipment?",
+        "a": "Some compatible controls can manage humidifiers or dehumidifiers, depending on system configuration."
+      },
+      {
+        "q": "Can you upgrade a basic thermostat to a smart model?",
+        "a": "Often yes, after confirming wiring and equipment compatibility."
+      }
+    ],
+    "related": [
+      "Thermostat Installation",
+      "Smart Thermostats",
+      "Humidifiers"
+    ]
+  }
+]

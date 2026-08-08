@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "naperville",
+    "city": "Naperville",
+    "county": "DuPage and Will",
+    "intro": "ColdNest provides residential heating, cooling and indoor air quality services for homeowners in Naperville, Illinois.",
+    "nearby": [
+      "Lisle",
+      "Bolingbrook",
+      "Wheaton"
+    ]
+  },
+  {
+    "slug": "aurora",
+    "city": "Aurora",
+    "county": "Kane, DuPage, Kendall and Will",
+    "intro": "Residential HVAC service for Aurora homeowners focused on dependable comfort through hot summers and cold Illinois winters.",
+    "nearby": [
+      "Naperville",
+      "Plainfield",
+      "Bolingbrook"
+    ]
+  },
+  {
+    "slug": "plainfield",
+    "city": "Plainfield",
+    "county": "Will and Kendall",
+    "intro": "ColdNest serves Plainfield homes with residential furnace, AC, heat pump and indoor air quality solutions.",
+    "nearby": [
+      "Naperville",
+      "Bolingbrook",
+      "Aurora"
+    ]
+  },
+  {
+    "slug": "bolingbrook",
+    "city": "Bolingbrook",
+    "county": "Will and DuPage",
+    "intro": "Professional residential heating and cooling service for Bolingbrook homeowners, from system repair to replacement planning.",
+    "nearby": [
+      "Naperville",
+      "Woodridge",
+      "Plainfield"
+    ]
+  },
+  {
+    "slug": "lisle",
+    "city": "Lisle",
+    "county": "DuPage",
+    "intro": "Residential HVAC service in Lisle with straightforward recommendations for heating, cooling and indoor comfort.",
+    "nearby": [
+      "Naperville",
+      "Downers Grove",
+      "Wheaton"
+    ]
+  },
+  {
+    "slug": "downers-grove",
+    "city": "Downers Grove",
+    "county": "DuPage",
+    "intro": "ColdNest helps Downers Grove homeowners maintain comfortable, reliable residential heating and cooling systems.",
+    "nearby": [
+      "Lisle",
+      "Woodridge",
+      "Lombard"
+    ]
+  },
+  {
+    "slug": "woodridge",
+    "city": "Woodridge",
+    "county": "DuPage, Will and Cook",
+    "intro": "Residential HVAC solutions for Woodridge homes, including furnaces, air conditioners, heat pumps and indoor air quality.",
+    "nearby": [
+      "Downers Grove",
+      "Lisle",
+      "Bolingbrook"
+    ]
+  },
+  {
+    "slug": "lombard",
+    "city": "Lombard",
+    "county": "DuPage",
+    "intro": "Professional residential heating, cooling and indoor air quality service for homeowners throughout Lombard.",
+    "nearby": [
+      "Glen Ellyn",
+      "Downers Grove",
+      "Wheaton"
+    ]
+  },
+  {
+    "slug": "wheaton",
+    "city": "Wheaton",
+    "county": "DuPage",
+    "intro": "ColdNest provides residential HVAC service in Wheaton with a focus on workmanship, communication and home comfort.",
+    "nearby": [
+      "Glen Ellyn",
+      "Lisle",
+      "Lombard"
+    ]
+  },
+  {
+    "slug": "glen-ellyn",
+    "city": "Glen Ellyn",
+    "county": "DuPage",
+    "intro": "Residential heating and cooling services for Glen Ellyn homeowners, including repair, installation and comfort upgrades.",
+    "nearby": [
+      "Wheaton",
+      "Lombard",
+      "Lisle"
+    ]
+  }
+]

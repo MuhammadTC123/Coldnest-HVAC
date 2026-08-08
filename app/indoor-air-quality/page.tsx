@@ -1,0 +1,1 @@
+import ServicePage from "@/components/ServicePage";import {iaq} from "@/data/services";export default function Page(){return <ServicePage name="Indoor Air Quality" title="Cleaner, More Comfortable Indoor Air" description="Residential purification, humidity, filtration and thermostat solutions designed to work with your HVAC system." items={iaq}/>;}

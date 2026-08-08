@@ -1,0 +1,3 @@
+export const heating=["Furnace Repair","Furnace Installation","Furnace Replacement","Furnace Maintenance","Heat Pump Repair","Heat Pump Installation","Heat Pump Maintenance","Boiler Repair","Boiler Installation","Thermostat Installation","Smart Thermostats"];
+export const cooling=["AC Repair","AC Installation","AC Replacement","AC Maintenance","Heat Pump Cooling","Mini Split Installation"];
+export const iaq=["Air Purifiers","Humidifiers","Dehumidifiers","UV Air Cleaners","Filter Replacement","Thermostat Upgrades"];

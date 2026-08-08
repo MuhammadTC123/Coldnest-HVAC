@@ -1,0 +1,1 @@
+import ServicePage from "@/components/ServicePage";import {cooling} from "@/data/services";export default function Page(){return <ServicePage name="Cooling" title="Dependable Cooling for Illinois Summers" description="Residential AC repair, installation, replacement, maintenance and ductless cooling solutions." items={cooling}/>;}

@@ -1,0 +1,1 @@
+export const site={company:"ColdNest Heating & Cooling",phone:"(945) 342-2316",phoneHref:"tel:+19453422316",email:"service@coldnesthvac.com",hours:"Mon–Sat, 8:00 AM–6:00 PM",areas:["Naperville","Aurora","Plainfield","Bolingbrook","Lisle","Downers Grove","Woodridge","Lombard","Wheaton","Glen Ellyn"]};
